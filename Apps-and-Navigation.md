@@ -25,7 +25,7 @@ When the keyboard is open, dismiss it before trying a bottom-edge gesture. The k
 - **Canvas:** draw with different colors, undo strokes, and clear the drawing after confirmation.
 - **Calendar:** create local events, including all-day and multi-day events. These do not sync with the iOS Calendar. Repeating events and invitations are not supported.
 - **Clock:** world clocks, alarms, a countdown timer, and a stopwatch with laps. Alarms and timers use notifications; Silent mode and Focus can affect delivery.
-- **Files:** browse Swift UI's own Documents folder. Create folders, import, preview, share, rename, and delete files. Imports choose a new name rather than overwriting an existing file.
+- **Files:** browse SwiftOS's own Documents folder. Create folders, import, preview, share, rename, and delete files. Imports choose a new name rather than overwriting an existing file.
 - **Voice Memos:** record, play back, rename, share, and delete recordings. Leaving the app stops and saves an active recording.
 - **Calculator:** arithmetic, percentages, sign changes, and chained calculations. It uses immediate execution rather than algebraic operator precedence.
 
@@ -35,6 +35,6 @@ Spotify and the optional assistant have provider request code. Their live-accoun
 
 Twenty-nine of the current 49 catalog entries remain concept demos. Wallet, Health, device views, and the password vault are examples. The vault has no real authentication; do not put passwords in it. Weather still shows a sample forecast.
 
-For current limits, see [Troubleshooting](https://github.com/Bryce-Whittsette/indica-os/wiki/Troubleshooting). The [source inventory](https://github.com/Bryce-Whittsette/indica-os/blob/main/docs/audit/app-inventory.md) contains the original audit; its line numbers and classifications describe that earlier baseline.
+For current limits, see [Troubleshooting](https://github.com/Bryce-Whittsette/SwiftOS/wiki/Troubleshooting). The [source inventory](https://github.com/Bryce-Whittsette/SwiftOS/blob/main/docs/audit/app-inventory.md) contains the original audit; its line numbers and classifications describe that earlier baseline.
 
-[Home](https://github.com/Bryce-Whittsette/indica-os/wiki)
+[Home](https://github.com/Bryce-Whittsette/SwiftOS/wiki)

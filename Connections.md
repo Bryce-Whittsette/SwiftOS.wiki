@@ -11,7 +11,7 @@ The local apps work without signing in. Connections are optional and each servic
    indicaos://oauth/spotify
    ```
 
-3. In Swift UI, open **Settings → Developer Integrations** and enter the Spotify client ID.
+3. In SwiftOS, open **Settings → Developer Integrations** and enter the Spotify client ID.
 4. Open the Spotify connection and choose **Connect Spotify**.
 5. Complete Spotify's sign-in and consent flow.
 
@@ -33,8 +33,8 @@ Messages remain in the current app session rather than a saved local transcript.
 
 ## Other services
 
-YouTube, Gmail, Outlook, Notion, Discord, and Telegram have external app links or setup screens. Adding a developer ID alone does not enable a full account integration. Use the official app or website for features Swift UI does not implement.
+YouTube, Gmail, Outlook, Notion, Discord, and Telegram have external app links or setup screens. Adding a developer ID alone does not enable a full account integration. Use the official app or website for features SwiftOS does not implement.
 
 Do not add API keys or tokens to the source tree, screenshots, or issue reports.
 
-[Home](https://github.com/Bryce-Whittsette/indica-os/wiki)
+[Home](https://github.com/Bryce-Whittsette/SwiftOS/wiki)

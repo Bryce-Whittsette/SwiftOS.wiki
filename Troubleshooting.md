@@ -6,9 +6,9 @@ Open `IndicaOS.xcodeproj` and select the shared `IndicaOS` scheme. Install an iO
 
 For a signing error, first try an iPhone simulator. Running on a physical phone requires your own development team and valid signing settings.
 
-## A swipe leaves Swift UI
+## A swipe leaves SwiftOS
 
-The app runs inside iOS, which keeps its own Home and Control Center gestures. Swift UI requests edge deferral, but the result has not been established on a physical iPhone. Use the in-app Home button while testing navigation. Dismiss the keyboard before starting a bottom-edge swipe.
+The app runs inside iOS, which keeps its own Home and Control Center gestures. SwiftOS requests edge deferral, but the result has not been established on a physical iPhone. Use the in-app Home button while testing navigation. Dismiss the keyboard before starting a bottom-edge swipe.
 
 ## Spotify does not connect
 
@@ -34,8 +34,8 @@ Look for **Concept demo · sample data**. Twenty-nine catalog entries are still 
 
 ## Report a problem
 
-[Open an issue](https://github.com/Bryce-Whittsette/indica-os/issues) with the app version or commit, device and iOS version, steps to reproduce, expected result, and what happened. Add a screenshot or recording when it helps. Remove personal content, API keys, and tokens first.
+[Open an issue](https://github.com/Bryce-Whittsette/SwiftOS/issues) with the app version or commit, device and iOS version, steps to reproduce, expected result, and what happened. Add a screenshot or recording when it helps. Remove personal content, API keys, and tokens first.
 
-The [release checklist](https://github.com/Bryce-Whittsette/indica-os/blob/main/docs/release-checks.md) tracks outstanding device, accessibility, audio, and live-account tests.
+The [release checklist](https://github.com/Bryce-Whittsette/SwiftOS/blob/main/docs/release-checks.md) tracks outstanding device, accessibility, audio, and live-account tests.
 
-[Home](https://github.com/Bryce-Whittsette/indica-os/wiki)
+[Home](https://github.com/Bryce-Whittsette/SwiftOS/wiki)

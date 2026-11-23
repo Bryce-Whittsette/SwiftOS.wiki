@@ -1,6 +1,6 @@
 # Development
 
-Swift UI uses SwiftUI for its screens and Apple frameworks for storage, audio, notifications, authentication, and device state. There is no separate application backend in this repository.
+SwiftOS uses SwiftUI for its screens and Apple frameworks for storage, audio, notifications, authentication, and device state. There is no separate application backend in this repository.
 
 ## Source layout
 
@@ -34,7 +34,7 @@ swiftc IndicaOS/LocalLogic.swift Tests/LocalLogicTests.swift -o /tmp/local-tests
 
 GitHub Actions runs these suites and an unsigned iOS Simulator build. Calculator checks cover 13 arithmetic cases; pager checks cover movement and settling; local logic checks cover Calendar and Clock rules, including time zones and daylight saving.
 
-Use [Getting Started](https://github.com/Bryce-Whittsette/indica-os/wiki/Getting-Started) for the build command. Keep build output outside the source tree.
+Use [Getting Started](https://github.com/Bryce-Whittsette/SwiftOS/wiki/Getting-Started) for the build command. Keep build output outside the source tree.
 
 ## Changing the project
 
@@ -42,6 +42,6 @@ Use a focused branch and PR. Add a regression check when changing a rule that ca
 
 The project and scheme are still `IndicaOS`. The bundle ID, URL scheme, Spotify callback, saved data keys, and Keychain service identify existing installs. Changing them needs a migration plan.
 
-The selected Instrument design direction is documented in [DESIGN.md](https://github.com/Bryce-Whittsette/indica-os/blob/main/DESIGN.md). Implementation status and remaining checks belong in the [changelog](https://github.com/Bryce-Whittsette/indica-os/blob/main/CHANGELOG.md) and [release checklist](https://github.com/Bryce-Whittsette/indica-os/blob/main/docs/release-checks.md).
+The selected Instrument design direction is documented in [DESIGN.md](https://github.com/Bryce-Whittsette/SwiftOS/blob/main/DESIGN.md). Implementation status and remaining checks belong in the [changelog](https://github.com/Bryce-Whittsette/SwiftOS/blob/main/CHANGELOG.md) and [release checklist](https://github.com/Bryce-Whittsette/SwiftOS/blob/main/docs/release-checks.md).
 
-[Home](https://github.com/Bryce-Whittsette/indica-os/wiki)
+[Home](https://github.com/Bryce-Whittsette/SwiftOS/wiki)

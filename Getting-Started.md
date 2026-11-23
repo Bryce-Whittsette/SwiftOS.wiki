@@ -12,15 +12,15 @@ The app targets iOS 17 and later. Recent local builds used Xcode 27.2. A success
 1. Clone the repository:
 
    ```sh
-   git clone https://github.com/Bryce-Whittsette/indica-os.git
-   cd indica-os
+   git clone https://github.com/Bryce-Whittsette/SwiftOS.git
+   cd SwiftOS
    ```
 
 2. Open `IndicaOS.xcodeproj`.
 3. Select the `IndicaOS` scheme and an installed iPhone simulator.
 4. Press Run.
 
-The old project and scheme names are intentional. The installed app's display name is Swift UI.
+Use the existing Xcode project and scheme names shown above. The installed build may display the earlier name Swift UI.
 
 You can also build from Terminal:
 
@@ -45,4 +45,4 @@ Connect your iPhone, select it in Xcode, and choose your own development team un
 
 Physical-device testing is still pending in the release checklist. In particular, check edge gestures, recording startup, and notification behavior on your device.
 
-[Home](https://github.com/Bryce-Whittsette/indica-os/wiki)
+[Home](https://github.com/Bryce-Whittsette/SwiftOS/wiki)
